@@ -1,0 +1,37 @@
+﻿id,food_name,category,quantity,unit,waste_kg,date,reason,notes,created_at,is_sample
+68244b73-01bb-4284-9706-ab44e833952f,Sourdough,Bakery,0.08,kg,0.08,2026-11-23,Spoiled,,2026-11-23,True
+3eae25e0-5dde-4ab0-a153-a9dd51a2c9de,Tomatoes,Vegetables,50.0,grams,0.05,2026-11-21,Over-prepared,Lunch service leftovers,2026-11-23,True
+70e711a8-b8cb-4d90-a006-56a765c33193,Mixed leftovers,Other,5.0,portions,0.75,2026-11-19,Plate leftovers,Stored past its best,2026-11-23,True
+f0dbd662-e7b1-4941-a3c3-a5d18f3b048c,Sauce,Other,0.47,kg,0.47,2026-11-16,Expired,Batch was larger than needed,2026-11-23,True
+a6e1ae93-2695-49af-8af4-8f293ca5db35,Bell peppers,Vegetables,410.0,grams,0.41,2026-11-18,Storage issue,,2026-11-23,True
+4db654eb-770e-4455-87a7-d3d93e0ec5d1,Soup,Other,6.0,portions,0.9,2026-11-15,Other,Lunch service leftovers,2026-11-23,True
+5566ad87-d08c-4736-9ab8-e551f42aac07,Lentils,Other,0.75,kg,0.75,2026-11-13,Spoiled,Stored past its best,2026-11-23,True
+9b166d8f-0360-463b-be74-c363646eb52a,Ground beef,Meat and Fish,540.0,grams,0.54,2026-11-11,Over-prepared,Batch was larger than needed,2026-11-23,True
+89831548-75f5-4376-b03a-94ce884551b2,Tofu,Meat and Fish,5.0,portions,0.75,2026-11-12,Plate leftovers,,2026-11-23,True
+3532ce60-7f1a-4d0f-94da-8fd928f17bcb,Tuna,Meat and Fish,1.23,kg,1.23,2026-11-10,Expired,Lunch service leftovers,2026-11-23,True
+00e0bfe8-a369-412d-8096-3de88bff020a,Spinach,Vegetables,230.0,grams,0.23,2026-11-07,Storage issue,Stored past its best,2026-11-23,True
+952761cf-98cd-4c8a-9f48-c1e5f71fa9f2,Croissants,Bakery,5.0,portions,0.75,2026-11-05,Other,Batch was larger than needed,2026-11-23,True
+a69e7152-56e8-4e5c-9561-0060d7d599d3,Mixed leftovers,Other,0.81,kg,0.81,2026-11-07,Spoiled,,2026-11-23,True
+36bb2995-a881-4513-b58c-8f2762e202d2,Cream,Dairy Products,510.0,grams,0.51,2026-11-04,Over-prepared,Lunch service leftovers,2026-11-23,True
+3b0f5c72-178f-49a7-a1ce-fe726b8c9d9d,Oranges,Fruits,1.0,portions,0.15,2026-11-02,Plate leftovers,Stored past its best,2026-11-23,True
+ae032807-aa91-4850-a23a-b081221aa349,Cooked rice,Rice and Grains,0.99,kg,0.99,2026-10-30,Expired,Batch was larger than needed,2026-11-23,True
+1455518f-f38b-4e31-995d-c5203e76844a,Apples,Fruits,320.0,grams,0.32,2026-11-01,Storage issue,,2026-11-23,True
+9118e739-8678-4d69-adc3-e041985ca810,Quinoa,Rice and Grains,5.0,portions,0.75,2026-10-30,Other,Lunch service leftovers,2026-11-23,True
+88746bc6-c3be-40d7-836b-f26355b45f6c,Tofu,Meat and Fish,0.73,kg,0.73,2026-10-27,Spoiled,Stored past its best,2026-11-23,True
+f55b2177-55bd-4844-a86d-6791b3304a56,Dinner rolls,Bakery,560.0,grams,0.56,2026-10-25,Over-prepared,Batch was larger than needed,2026-11-23,True
+ae22f44b-492b-49b4-afa3-82b9e5fb109e,Spinach,Vegetables,2.0,portions,0.3,2026-10-26,Plate leftovers,,2026-11-23,True
+2993dc29-97af-41c1-975e-902ba44043cd,Croissants,Bakery,1.09,kg,1.09,2026-10-24,Expired,Lunch service leftovers,2026-11-23,True
+d5b371b6-a743-4fe3-baf6-bd5275317b52,Strawberries,Fruits,110.0,grams,0.11,2026-10-22,Storage issue,Stored past its best,2026-11-23,True
+8fa57226-05ff-4227-813a-3810f2a64ecb,Cream,Dairy Products,6.0,portions,0.9,2026-10-19,Other,Batch was larger than needed,2026-11-23,True
+1507eb2f-8cfe-4534-a04c-1654ee70e234,Butter,Dairy Products,0.97,kg,0.97,2026-10-21,Spoiled,,2026-11-23,True
+42baa692-825c-4148-b3c0-39630fc1c33d,Bananas,Fruits,260.0,grams,0.26,2026-10-18,Over-prepared,Lunch service leftovers,2026-11-23,True
+e4d463ce-d4a0-4429-9c07-33807859d52f,Apples,Fruits,1.0,portions,0.15,2026-10-16,Plate leftovers,Stored past its best,2026-11-23,True
+e884ae82-12de-49e6-abac-7059094e5201,Ground beef,Meat and Fish,1.46,kg,1.46,2026-10-14,Expired,Batch was larger than needed,2026-11-23,True
+6b4b74c3-c9ec-4cfa-88d1-5a9ddad95881,Cream,Dairy Products,560.0,grams,0.56,2026-10-15,Storage issue,,2026-11-23,True
+9a3a7ea2-81e4-4fb5-95d3-83eff3af71df,Oats,Rice and Grains,5.0,portions,0.75,2026-10-13,Other,Lunch service leftovers,2026-11-23,True
+9c6b1916-6c62-4b57-9ce4-5ec6f03bfee9,Grilled chicken,Meat and Fish,0.53,kg,0.53,2026-10-10,Spoiled,Stored past its best,2026-11-23,True
+467eeeda-71b9-49a6-b1da-3cbc8b07a3f0,Yogurt,Dairy Products,620.0,grams,0.62,2026-10-08,Over-prepared,Batch was larger than needed,2026-11-23,True
+fdb6585e-e410-4c19-8cca-ce8a85be46e5,Lettuce,Vegetables,4.0,portions,0.6,2026-10-10,Plate leftovers,,2026-11-23,True
+54210942-e462-4b3c-8d57-3a24e2714fa3,Tofu,Meat and Fish,0.3,kg,0.3,2026-10-07,Expired,Lunch service leftovers,2026-11-23,True
+8ff8c1f5-0665-45a6-a5a5-064a58b200fb,Oats,Rice and Grains,400.0,grams,0.4,2026-10-05,Storage issue,Stored past its best,2026-11-23,True
+26f28311-09e2-413c-b754-3535b87f71ac,Milk,Dairy Products,2.0,portions,0.3,2026-10-02,Other,Batch was larger than needed,2026-11-23,True
